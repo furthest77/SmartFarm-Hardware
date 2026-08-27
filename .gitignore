@@ -12,6 +12,18 @@ Desktop.ini
 *.bak
 *.log
 
+# EasyEDA SQLite transient files
+*.eprj-wal
+*.eprj-shm
+*.eprj-journal
+*.eprj2-wal
+*.eprj2-shm
+*.eprj2-journal
+
+# EasyEDA Bridge runtime files
+*.pid
+*.port
+
 # Node tools
 node_modules/
 
