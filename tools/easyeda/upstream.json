@@ -1,0 +1,14 @@
+{
+  "easyedaApiSkill": {
+    "repository": "https://github.com/easyeda/easyeda-api-skill.git",
+    "version": "1.1.27",
+    "refType": "commit",
+    "commit": "15f2feaf2c5d2db1c2a58cfdb37bfac31f1170a6"
+  },
+  "runApiGateway": {
+    "repository": "https://github.com/easyeda/eext-run-api-gateway.git",
+    "version": "1.0.5",
+    "tag": "v1.0.5",
+    "commit": "60e3fe3d2df41cb7aff017298c6c9c6497a37901"
+  }
+}
